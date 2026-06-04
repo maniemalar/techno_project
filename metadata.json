@@ -1,0 +1,6 @@
+{
+  "name": "CoachTrack MY",
+  "description": "A bilingual premium trainer and trainee tracking platform with AI-powered insights, dynamic workout building, and hyper-localized nutrition loggers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
